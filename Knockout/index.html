@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>knockout game</title> <!-- Titel på spelet -->
+    <link rel="stylesheet" href="styles.css"> <!-- Länk till en CSS-fil -->
+
+</head>
+<body>
+    <div class="app-wrapper"> 
+        <h1> Knockout Game </h1>
+        <h3>Choose your knockout number</h3>
+         <!-- Dropdown-meny där användaren kan välja knockout-numret -->
+        <select id="knockout-number" class="knockout-number-container">
+            <option value="6" selected>6</option> 
+            <option value="7" >7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+        </select>
+        <p class="dice-number"> </p> <!-- här Visar knockout-numret-->
+        <div class="Dices-wrapper">
+             <!-- Dices Bilder -->
+            <div class="Dices">
+                <img src="bilder\dice1.png" class="dice-1">
+                <img src="bilder\dice1.png" class="dice-2">
+             </div>
+
+            
+             <div class="points">
+                <div class="left-group">
+                    <p>sum: </p>
+                     <p class="dice-sum">0</p>  <!-- Visar summan av de två tärningarna -->
+                </div>
+                 <div class="right-group">
+                    <p class="total-points">total score: 0</p>  <!-- Totala poängen visas här -->
+                 </div>
+            </div>
+
+             <div class="button-container">
+                <button class="btn-roll">Roll</button>  <!-- Knapp för att rulla tärningarna -->
+                <button class="btn-reset">Reset</button> <!-- Knapp för att återställa spelet -->
+             </div>
+        </div>
+     </div>
+     <script src="script.js"></script> <!-- Länk till JavaScript-filen -->
+</body>
+</html>

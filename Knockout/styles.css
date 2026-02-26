@@ -1,0 +1,101 @@
+body {
+    font-family: Arial, sans-serif; /* standrdfont är rial*/
+    background: linear-gradient(to right, #b3cde0, #decbe4); /* Skapar gradient bakgrund */
+    display: flex;
+    justify-content: center; /* lägga innehållet i center horizintally */
+    align-items: center; /* lägga innehållet i center vertikally */
+    height: 100vh; /* för sidan fyller hela höjden på skärmen */
+    margin: 0; /* Tar bort margin*/
+}
+
+/* Wrapper för hela appen */
+.app-wrapper {
+    text-align: center; /* lägga innehållet i center*/
+    background-color: #f0f0f0; /* lääga bakgrund color för innehållsområdet */
+    padding: 20px; /* Lägga till padding  runt innehållet */
+    border-radius: 10px; /* Gör kanterna rundade */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Lägger till en shadow */
+}
+ /* Stil för huvudrubrik */
+h1 {
+    color: rgb(58, 76, 126);
+    font-size: 3em;
+    margin-bottom: 20px;
+    box-shadow: #b3cde0;
+}
+
+/* Stil för underrubrik */
+h3 {
+    font-family: 'Times New Roman', Times, serif;
+    color: #d734ca;
+}
+
+/* Stil för knockout-numret dropdown */
+.knockout-number-container
+{
+    max-width: 200px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px; /*rundad hörn*/
+}
+
+/* Wrapper för tärningarna, sum, totalpoäng och knappar*/
+.Dices-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+ /* Grupp för tärningarna */
+.Dices {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+/* Stil för tärningsbilder */
+.Dices img {
+    width: 200px;
+    height: 200px;
+    margin: 0 10px;
+}
+/* Wrapper för poäng(sum och totalscore */
+.points {
+    display: flex;
+    justify-content: space-between;
+    width: 400px;
+    font-size: 1.2em; /* Justera storleken vid behov */
+}
+/* leftgrupp för sum , right grupp för totalscore*/
+.left-group, .right-group {
+    display: flex; /* Lägger dem på rad */
+    gap: 10px; /* Skapar mellanrum mellan elementen */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(54, 102, 102);
+
+}
+/* Wrapper för knappar */
+.button-container {
+    display: flex;/* för knappar ligger bredvid varandra*/
+    justify-content: center;
+    flex-direction: row; /* Lägger dem i rad */
+    align-items: center;
+}
+/* Stil för knappar */
+.btn-roll, .btn-reset {
+    background-color: rgb(53, 56, 137);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-left: 60px;
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100px;
+}
+/* Ändra färg vid hover */
+.btn-roll:hover {
+    background-color: rgb(240, 19, 19);
+}
+/* Ändra färg vid hover */
+.btn-reset:hover {
+    background-color: rgb(240, 19, 19);
+}
